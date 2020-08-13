@@ -10,3 +10,5 @@ You can check the lessons:
 4. [Present Progressive and Simple Present Tense](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-4-Present-Progressive-and-Simple-Present-Tense)
 5. [Imperative](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-5-Imperative)
 6. [Simple Past Tense: Affirmative Statements](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-6-Simple-Past-Tense:-Affirmative-Statements)
+7. [Simple Past Tense: Negative Statements and Questions](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-7-Simple-Past-Tense:-Negative-Statements-and-Questions)
+8. [Used To](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-8-Used-To)
