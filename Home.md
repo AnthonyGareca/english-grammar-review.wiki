@@ -12,3 +12,5 @@ You can check the lessons:
 6. [Simple Past Tense: Affirmative Statements](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-6-Simple-Past-Tense:-Affirmative-Statements)
 7. [Simple Past Tense: Negative Statements and Questions](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-7-Simple-Past-Tense:-Negative-Statements-and-Questions)
 8. [Used To](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-8-Used-To)
+9. [Past Progressive](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-9-Past-Progressive)
+10. [Past Progressive and Simple Past Tense](https://github.com/AnthonyGareca/english-grammar-review/wiki/Unit-10-Past-Progressive-and-Simple-Past-Tense)
